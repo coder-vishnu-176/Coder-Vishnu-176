@@ -178,10 +178,10 @@ const vishnu = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-m)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnuvardhannm176/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vishnuvardhann.m176@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=netlify&logoColor=70a5fd)](https://vishnubuilds.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vishnuvardhann)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=netlify&logoColor=70a5fd)](https://devbyvishnu.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/coder-vishnu-176)
 
 </div>
 
